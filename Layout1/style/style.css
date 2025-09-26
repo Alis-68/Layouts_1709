@@ -1,0 +1,54 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+header {
+  background: blue;
+  color: white;
+  text-align: center;
+  padding: 40px;
+}
+
+/* Conteúdo principal com 3 colunas */
+.conteudo {
+  display: flex;
+  flex: 1;
+}
+
+.coluna {
+  flex: 1;
+  padding: 50px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.coluna:nth-child(1) {
+  background: skyblue;
+}
+
+.coluna:nth-child(2) {
+  background: pink;
+}
+
+.coluna:nth-child(3) {
+  background: skyblue;
+}
+
+/* Footer */
+footer {
+  background: purple;
+  color: white;
+  text-align: center;
+  padding: 30px;
+}

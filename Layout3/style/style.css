@@ -1,0 +1,56 @@
+#Header {
+    color: white;
+    background-color: rgb(252, 120, 33);
+    width: 300px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    margin: 10px;
+}
+.Container1 {
+    display:flex ;
+
+}
+#Box1 {
+    margin: 10px;
+     background-color: rgb(252, 120, 33);
+     color: white;
+     width: 120px;
+     height: 120px;
+}
+#Box2 {
+    margin: 10px;
+     background-color: rgb(252, 120, 33);
+     color: white;
+       width: 120px;
+       height: 120px;
+}
+#Box3 {
+    margin: 10px;
+     background-color: rgb(252, 120, 33);
+     color: white;
+       width: 120px;
+       height: 120px;
+}
+#Box4 {
+    margin: 10px;
+     background-color: rgb(252, 120, 33);
+     color: white;
+     height: 300px;
+     width: 120px
+}
+#MainContent {
+ background-color: rgb(252, 120, 33);
+     color: white;
+     width: 410px;
+     margin-top: -180px;
+     height: 170px;
+     margin-left: 10px;
+}
+#Footer {
+    margin: 10px;
+    background-color: rgb(252, 120, 33);
+     color: white;
+     width: 540px;
+     height: 60px;
+}

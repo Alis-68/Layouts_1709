@@ -1,0 +1,71 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Layout principal com Grid */
+.grid-container {
+  display: grid;
+  grid-template-areas:
+    "title title"
+    "menu main"
+    "footer footer";
+  grid-template-columns: 200px 1fr;
+  grid-template-rows: 80px 1fr 60px;
+  gap: 10px;
+  width: 90%;
+  height: 90vh;
+}
+
+/* Áreas */
+.title {
+  grid-area: title;
+  background: #f8d7da; /* vermelho claro */
+  text-align: center;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 200px;
+}
+
+.menu {
+  grid-area: menu;
+  background: #d4edda; /* verde claro */
+  text-align: center;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.main {
+  grid-area: main;
+  background: #d6d8f6; /* azul claro */
+  text-align: center;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: -90px;
+}
+
+.footer {
+  grid-area: footer;
+  background: #fff3cd; /* amarelo claro */
+  text-align: center;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
